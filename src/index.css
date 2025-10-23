@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colores personalizados */
+  --color-primary: #411D53;
+  --color-primary-dark: #2E143B;
+  --color-primary-hover: #622F7B;
+  --color-primary-light: #7B4A99;
+
+  --color-secondary: #E6C79C;
+  --color-secondary-hover: #D7B580;
+  --color-secondary-2: #5F9F44;
+
+  --color-background: #1A1022;
+  --color-card: #2A1A38;
+}
+
+@layer base {
+  * {
+    @apply box-border;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply bg-background text-white min-h-screen;
+    font-family: system-ui, 'Inter Variable', ui-sans-serif, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    line-height: 1.6;
+  }
+
+  /* Scrollbar personalizado */
+  *::-webkit-scrollbar {
+    @apply w-2 h-2;
+  }
+
+  *::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    @apply bg-white/20 rounded transition-colors;
+  }
+
+  *::-webkit-scrollbar-thumb:hover {
+    @apply bg-white/30;
+  }
+}
+
+@font-face {
+  font-family: 'Inter Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url(https://cdn.jsdelivr.net/fontsource/fonts/inter:vf@latest/latin-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
